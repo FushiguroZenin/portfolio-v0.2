@@ -1,0 +1,11 @@
+:root {
+
+  --font-primary: var(--font-familjen);
+
+  --background: #050505;
+
+  --foreground: #ffffff;
+
+  --text-muted: rgba(255,255,255,0.65);
+
+}
